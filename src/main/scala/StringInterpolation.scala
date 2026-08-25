@@ -1,0 +1,4 @@
+@main
+def StringInterpolation():Unit={
+  
+}

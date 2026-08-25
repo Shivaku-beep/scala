@@ -1,0 +1,26 @@
+@main
+def list():Unit={
+  val fruit=List("apple","goa","jaga")
+  println(fruit)
+  println(fruit(1))
+  println(fruit.slice(2,4))
+  val fruit1=fruit.appended("dragon fruit")
+  println(fruit1)
+  println(fruit1.drop(2))
+  println(fruit1.appendedAll(List("x","y","z")))
+  println(fruit1.length)
+  println(fruit.contains("apple"))
+  println(fruit.sorted)
+  println(fruit.isEmpty)
+  val num=List(10,20,60,90)
+  println(num.max)
+  println(num.min)
+  val num1=num.map( x=> x*x)
+  println(num1)
+  val num2=num.filter(x => x>300)
+  println(num2)
+  println(fruit.map( x => x.length))
+  println(fruit.map(x => x.toLowerCase))
+  println(fruit.indexOf("apple"))
+
+}
